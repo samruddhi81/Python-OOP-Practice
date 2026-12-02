@@ -39,10 +39,6 @@ A collection of Python programs and practice exercises covering Object-Oriented 
 - Python 3
 - Visual Studio Code
 
-## 🎯 Purpose
-
-The purpose of this repository is to strengthen my Python programming fundamentals, understand Object-Oriented Programming concepts, and develop problem-solving skills through practical coding exercises.
-
 ## 🚀 Future Improvements
 
 - Add more Python practice programs.
@@ -54,4 +50,4 @@ The purpose of this repository is to strengthen my Python programming fundamenta
 
 **Author:** Python Learner
 
-*This repository is part of my continuous learning journey in Python programming and software development.*
+*This repository is part of my continuous learning journey in Python programming.*
