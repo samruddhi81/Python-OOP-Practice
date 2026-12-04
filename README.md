@@ -1,6 +1,6 @@
 # Python OOP Practice
 
-A collection of Python programs and practice exercises covering Object-Oriented Programming (OOP), core Python concepts, and problem-solving.
+A collection of Python programs and practice exercises covering Object-Oriented Programming (OOP), core Python concepts, problem-solving, and database operations.
 
 ## 📚 Topics Covered
 
@@ -15,6 +15,10 @@ A collection of Python programs and practice exercises covering Object-Oriented 
 - Polymorphism
 - Operator Overloading
 - Abstraction using ABC and Abstract Methods
+- Python Functions and Problem-Solving
+- SQLite Database Connectivity
+- SQL Queries (`SELECT`, `WHERE`, `ORDER BY`, `LIMIT`)
+- SQL Aggregate Functions (`COUNT()`, `MAX()`, `MIN()`, `AVG()`)
 
 ## 💻 Programs
 
@@ -33,21 +37,30 @@ A collection of Python programs and practice exercises covering Object-Oriented 
 | `11_abstraction.py` | Abstract classes and methods |
 | `12_list_statistics.py` | Largest, smallest, and average of numbers |
 | `13_employee_salary_management.py` | OOP concepts applied to employee salary calculation |
+| `14_sensor_statistics.py` | Retrieving sensor readings and calculating statistics using SQLite |
 
 ## 🛠️ Technologies Used
 
 - Python 3
+- SQLite
 - Visual Studio Code
+- Git and GitHub
+
+## 🎯 Purpose
+
+The purpose of this repository is to strengthen my Python programming fundamentals, understand Object-Oriented Programming concepts, improve problem-solving skills, and gain practical experience with database operations through coding exercises.
 
 ## 🚀 Future Improvements
 
 - Add more Python practice programs.
 - Explore advanced Python concepts.
+- Practice advanced SQL queries and database management.
 - Build practical projects using OOP.
+- Develop Python-based applications.
 - Improve code structure and exception handling.
 
 ---
 
 **Author:** Python Learner
 
-*This repository is part of my continuous learning journey in Python programming.*
+*This repository is part of my continuous learning journey in Python programming and software development.*
