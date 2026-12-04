@@ -38,6 +38,7 @@ A collection of Python programs and practice exercises covering Object-Oriented 
 | `12_list_statistics.py` | Largest, smallest, and average of numbers |
 | `13_employee_salary_management.py` | OOP concepts applied to employee salary calculation |
 | `14_sensor_statistics.py` | Retrieving sensor readings and calculating statistics using SQLite |
+| `15_group_by_practice.py` | Grouping sensor readings by humidity and calculating average temperature using SQLite GROUP BY and ORDER BY |
 
 ## 🛠️ Technologies Used
 
