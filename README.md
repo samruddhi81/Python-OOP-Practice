@@ -1,7 +1,12 @@
-# Python OOP Practice
+🐍 Python Programming & OOP Portfolio
 
-A collection of Python programs and practice exercises covering Object-Oriented Programming (OOP), core Python concepts, problem-solving, and database operations.
+<p align="center">
 
+Learning Python Through Concepts, Coding Practice & Mini Projects
+
+A collection of Python programs demonstrating programming fundamentals, Object-Oriented Programming, problem-solving, and SQLite database operations.
+
+</p>
 ## 📚 Topics Covered
 
 - Classes and Objects
